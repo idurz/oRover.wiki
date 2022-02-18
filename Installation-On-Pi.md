@@ -3,11 +3,11 @@ This repository assumes you have the skills to install a Raspberry and have a co
 Also [randomnerdtutorials](https://randomnerdtutorials.com/installing-raspbian-lite-enabling-and-connecting-with-ssh/) might be of great help.
 
 # Python version
-Check which python version you are running with the command:
+Logon to the Pi you will use for this project via a shell. Check which python version you are running with the command:
 
 `python --version`
 
-  * If the answer started with "Python 3" -> You are done with this step; [start installing Flask](https://github.com/idurz/oRover/blob/main/README.md#instal-flask)
+  * If the answer started with "Python 3" -> You are done with this step; continue with [start installing Flask](#instal-flask)
   * If the answer started with "Python 2" or the command failed try 
 
 `python3 --version`
@@ -27,7 +27,7 @@ Note that the last number is dependant on the answer from the previous command.
 after the install completes succcesfully, restart this step.
 
 # Install PIP
-PIP is the Python package processor. We need to install this to complete the next step. This is a Python script that uses some bootstrapping logic to install pip.
+PIP is the Python package processor. We need to install this to complete the next step. This is a Python script that uses some bootstrapping logic to install pip. For the python  3 version we need, this step is not necessary since python 3.4 and above have PIP installed by default.
 
 Download the script, from https://bootstrap.pypa.io/get-pip.py.
 
@@ -40,10 +40,13 @@ If not already present, install Flak in your PI with the following commands.
 
 `pip3 install -U Flask`
 
-## Instal pyserial
+# Instal pyserial
 The oRover webserver communicates with the Arduino motor controller via a serial port. If not already present, install pySerial in your PI with the following commands.
 
 `pip3 install pyserial`
+
+# Install Joystick library
+
 
 # Install oRover
 After completing the above Flask step we have all the conditions met to install the oRover web server. Download the code with
