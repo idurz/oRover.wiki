@@ -8,9 +8,11 @@ For now, writing this early 2022, consider this project as a study, a demo a tri
 
 # Documentation Index
 
-[Installing oRover](installation)
+Build the Hardware
 
-Hardware
+[Installing oRover Software](installation)
+
+
 
 
 
