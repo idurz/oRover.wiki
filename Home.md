@@ -11,7 +11,7 @@ Although far from complete, you might like some of the ideas or help us forward 
 
 Build the Hardware
 
-[Pi Software Instal](installation On Pi)
+[installation On Pi](https://github.com/idurz/oRover/wiki/Installation-On-Pi)
 
 
 
