@@ -47,6 +47,7 @@ The oRover webserver communicates with the Arduino motor controller via a serial
 
 # Install Joystick library
 
+For testing purposes a joystick library is used, thanks to [Bobbotecks library](https://github.com/bobboteck/JoyStick) This library, based on HTML5 emulates a joystick in your browser which allows you to control your oRover. The library is automatic installed while downloading the below software.
 
 # Install oRover
 After completing the above Flask step we have all the conditions met to install the oRover web server. Download the code with
